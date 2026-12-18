@@ -1,0 +1,26 @@
+// DM Environment file for Zelda Online.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "backup"
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "GM.dm"
+#include "guilds.dm"
+#include "hearts.dm"
+#include "Main.dm"
+#include "menus.dm"
+#include "Save.dm"
+#include "test.dm"
+#include "Main.dms"
+#include "backup\map.dmp"
+// END_INCLUDE
+
